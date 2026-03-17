@@ -1,0 +1,125 @@
+/* הצבעים של הרצועות */
+#first {
+    background-color: #f77ec7;
+}
+
+#second {
+    background-color: #72ed95;
+}
+
+#third {
+    background-color: #63b9f7;
+}
+
+#fourth {
+    background-color: #ffdb66;
+}
+
+#fifth {
+    background-color: #f86874;
+}
+
+.strip1,
+.strip2 {
+    height: 57vh;
+    width: 80vw;
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+/* עיצוב התמונה */
+.picture1 img,
+.picture2 img {
+    height: 35vh;
+    object-fit: cover;
+    max-width: 100%;
+}
+
+.picture1,
+.picture2 {
+    max-width: 45%;
+}
+
+/* עיצוב הטקסט */
+.text1,
+.text2 {
+    color: black;
+    font-size: large;
+    font-weight: 700;
+    max-width: 45%;
+}
+
+
+/* מיקום של התמונות משני הסוגים */
+.picture1,
+.text2 {
+    position: absolute;
+    right: 5%;
+    text-align: right;
+}
+
+.picture2,
+.text1 {
+    position: absolute;
+    left: 5%;
+    text-align: left;
+}
+
+.strip1 {
+    opacity: 0;
+    transform: translateX(-100%);
+    animation: slideInLeft 3s forwards;
+}
+
+.strip2 {
+    opacity: 0;
+    transform: translateX(100%);
+    animation: slideInRight 3s forwards;
+}
+
+
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .picture1,
+    .picture2 {
+        max-width: 100%;
+        opacity: 0.4;
+    }
+
+    .text1,
+    .text2 {
+        right: 0%;
+        max-width: 100%;
+        text-align: center;
+        font-size: medium;
+    }
+
+}

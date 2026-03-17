@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- הוספת אייקון -->
+    <link rel="icon" href="../files/pictures/תמונות לדף הבית/איקון.png">
+    <link rel="stylesheet" href="../css/forContact.css">
+    <link rel="stylesheet" href="../css/General.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>יצירת קשר...</title>
+</head>
+
+<body>
+    <header>
+        <!-- קישור ללוגו -->
+        <div class="divLogo">
+            <a href="homePage.html">
+                <img class="logo" src="../files/pictures/תמונות לדף הבית/לוגו.png">
+            </a>
+        </div>
+        <!-- סרגל בחירה -->
+        <div class="ruler">
+            <div class="category"><a href="DryInflatables.html" target="_self">מתנפחים יבשים</a></div>
+            <div class="category"><a href="WetInflatables.html" target="_self">מתנפחים רטובים</a></div>
+            <div class="category"><a href="SoapBubbles.html" target="_self">בועות סבון</a></div>
+            <div class="category"><a href="ForBabies.html" target="_self">לקטנטנים</a></div>
+            <div class="category"><a href="Food.html" target="_self">מזנון</a></div>
+            <div class="category"><a href="About.html" target="_self">אודות</a></div>
+            <div class="category"><a href="contact2.html" target="_self">צור קשר</a></div>
+        </div>
+    </header>
+
+    <h2>טופס יצירת קשר</h2>
+
+
+    <form action="./finish-request.html" id="contact-form">
+
+        <h3>פרטים אישיים</h3>
+        <div class="half-form">
+            <div class="form-item">
+                <label for="first-name">שם פרטי</label>
+                <input type="text" name="first-name" pattern="^[a-zA-Zא-ת]+$" title="יש להכניס אותיות בלבד" required>
+            </div>
+
+            <div class="form-item">
+                <label for="last-name">שם משפחה</label>
+                <input type="text" name="last-name" pattern="^[a-zA-Zא-ת]+$" title="יש להכניס אותיות בלבד" required>
+            </div>
+
+            <div class="form-item">
+                <label for="mail">מייל</label>
+                <input type="email" name="mail" pattern="\w+@\w+\.(org|il|com)$"
+                    placeholder="  המסתיים ב com/ .il/ .org." required title="המייל צריך להסתיים ב com/ .il/ .org.">
+            </div>
+
+            <div class="form-item">
+                <label for="phone">פלאפון</label>
+                <input type="tel" name="phone" pattern="\d{2,3}-\d{7}" placeholder="  000-0000000 / 00-0000000" required
+                    title="  000-0000000 / 00-0000000">
+            </div>
+
+            <div class="form-item">
+                <label for="street"> רחוב</label>
+                <input type="text" name="street" required>
+            </div>
+
+            <div class="form-item">
+                <label for="house-number"> מספר בניין</label>
+                <input type="number" name="house-number" min="1" required>
+            </div>
+
+            <div class="form-item">
+                <label for="city">עיר </label>
+                <input type="text" name="city" pattern="^[a-zA-Zא-ת]+$" title="יש להכניס אותיות בלבד" required>
+            </div>
+
+        </div>
+
+        <h3>תוכן הפנייה</h3>
+        <div class="half-form" style="justify-content: center;">
+            <textarea cols="40" rows="10" required placeholder="כתוב כאן את פנייתך" style="font-size:large;"></textarea>
+        </div>
+
+        <button type="submit">שליחה</button>
+        <button type="reset">ניקוי טופס</button>
+
+    </form>
+</body>
+
+<footer>
+    <div class="colHazcuiot">© כל הזכויות שמורות ל HAPPY-LAND </div>
+    <a href="About.html" target="_self">אודותינו...</a>
+</footer>
+
+</body>
+
+</html>

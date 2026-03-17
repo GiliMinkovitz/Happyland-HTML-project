@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- הוספת אייקון -->
+    <link rel="icon" href="../files/pictures/תמונות לדף הבית/איקון.png">
+    <link rel="stylesheet" href="../css/General.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אודות...</title>
+</head>
+
+
+<!-- עיצוב הדף -->
+<style>
+    #about {
+        display: flex;
+        justify-content: center;
+        min-height: 46vh;
+    }
+
+    p {
+        margin-top: 5px;
+        text-align: center;
+        width: 60vw;
+        color: blue;
+        font-size: x-large;
+        opacity: 0;
+        transform: translateY(20px);
+        animation: animation 4s ease-out forwards;
+
+    }
+
+    @keyframes animation {
+    0% {
+        opacity: 0;
+        transform: translateY(20px); /* למטה */
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0); /* מיקום סופי */
+    }
+}
+
+    @media (max-width: 768px) {
+        p {
+            font-size: large;
+        }
+    }
+</style>
+
+<body>
+    <header>
+        <!-- קישור ללוגו -->
+        <div class="divLogo">
+            <a href="homePage.html">
+                <img class="logo" src="../files/pictures/תמונות לדף הבית/לוגו.png">
+            </a>
+        </div>
+        <!-- סרגל בחירה -->
+        <div class="ruler">
+            <div class="category"><a href="DryInflatables.html" target="_self">מתנפחים יבשים</a></div>
+            <div class="category"><a href="WetInflatables.html" target="_self">מתנפחים רטובים</a></div>
+            <div class="category"><a href="SoapBubbles.html" target="_self">בועות סבון</a></div>
+            <div class="category"><a href="ForBabies.html" target="_self">לקטנטנים</a></div>
+            <div class="category"><a href="Food.html" target="_self">מזנון</a></div>
+            <div class="category"><a href="About.html" target="_self">אודות</a></div>
+            <div class="category"><a href="contact2.html" target="_self">צור קשר</a></div>
+        </div>
+    </header>
+    <h2>אודותינו...</h2>
+
+    <div id="about">
+        <p>חברת HAPPY-LAND הוקמה במטרה להפיק אירועים צבעוניים, משמחים ועשירים בפעילות פיזית, תוך כדי שמירה על בטיחות
+            וחדשנות.😊🦋<br>
+            חברת HAPPY-LAND מתחדשת לעיתים קרובות במתקנים חדשים וייחודיים על מנת ליצור פעילות חברתית, מהנה ומאתגרת אצל
+            הילדים, כמו קפיצה וטיפוס אתגרי על מתקנים תוך שחרור אנרגיות ותנועתיות מרבית.🛝🚴<br>
+            מלבד המתנפחים, HAPPY-LAND מציעה קניית דוכני מזון איכותיים ועמידים🍿🍧🧇.<br> בנוסף לכך, ב HAPPY-LAND חשבנו
+            עליכם,
+            וחסכנו
+            לכם מאמץ מיותר בכך שריכזנו עבורכם את כל המוצרים הנדרשים להפעלת דוכני המזון!!!<br>
+            מחכים לפגוש אתכם...❤️🎉
+        </p>
+    </div>
+
+
+    <footer>
+        <div class="colHazcuiot">© כל הזכויות שמורות ל HAPPY-LAND </div>
+        <a href="About.html" target="_self">אודותינו...</a>
+    </footer>
+</body>
+
+</html>
